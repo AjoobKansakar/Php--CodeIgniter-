@@ -1,0 +1,60 @@
+html {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#title {
+    text-align: center;
+    font-weight: bold;
+    font-size: 3em;
+}
+
+.data-form {
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: auto;
+    padding: 20px;
+    background-color: #262626;
+    border-radius: 12px;
+    box-shadow: 1px 6px 8px;
+}
+
+.labels {
+    color: #fff;
+    font-size: 2em;
+}
+
+.data-form input {
+    height: 30px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+#add-btn {
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.5s ease-in;
+}
+
+#add-btn:hover {
+    transform: scale(1.02);
+}
+
+textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+    margin-bottom: 20px;
+}
